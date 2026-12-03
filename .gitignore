@@ -27,3 +27,9 @@ assets/_src/
 assets/photo/*
 !assets/photo/hero-*.jpg
 assets/view2.jpg
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
